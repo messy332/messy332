@@ -1,4 +1,4 @@
-<h1>I'm Parminder Cristoria</h1>
+### <h1>I'm Parminder Cristoria</h1>
 
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
@@ -11,12 +11,12 @@
 
 ---
 
-### What I'm Currently Building
+### <h3> What I'm Currently Building <h3>
 
 - 🎓 **OJT Monitoring System** - Streamlining internship tracking and management
 - 🌾 **Farmtrack** - Agricultural monitoring and management solution
 - 🏥 **Clinic Appointment System** - Healthcare scheduling made simple
-- 📱 Scape – Coffee Cup Detection App
+- 📱 **Scape** – Coffee Cup Detection App
 
 ---
 
@@ -24,17 +24,18 @@
 
 ```javascript
 const parminder = {
-    pronouns: "He" | "Him",
-    code: ["PHP", "JavaScript", "Python", "Java", "Dart", "HTML", "CSS"],
+    pronouns: "She" | "Her",
+    code: ["PHP", "JavaScript", "Python", "Java", "Dart", "HTML", "CSS", "Python"],
     currentlyWorking: [
         "OJT Monitoring System",
         "Farmtrack",
-        "Clinic Appointment System"
+        "Clinic Appointment System",
+        "Smart Energy Management System"
     ],
     technologies: {
         frontEnd: {
             css: ["Tailwind CSS", "Bootstrap", "Custom CSS"],
-            js: ["Vanilla JS", "jQuery"]
+            js: ["VueJs", "NextJs"]
         },
         backEnd: {
             php: ["Laravel", "Native PHP"],
@@ -44,11 +45,11 @@ const parminder = {
         mobileApp: {
             crossPlatform: ["Flutter", "Dart"]
         },
-        databases: ["MySQL"],
-        tools: ["Git", "VS Code", "XAMPP", "Composer"]
+        databases: ["MySQL", "PostgreSQL"],
+        tools: ["Git", "VS Code", "XAMPP", "Composer", "Supabase"]
     },
-    currentFocus: "Building web & mobile apps that solve real-world problems",
-    funFact: "I turn coffee into code and ideas into working applications! ☕"
+    currentFocus: "Building web that solve real-world problems",
+    funFact: "Every Problem has a Reason"
 };
 ```
 
