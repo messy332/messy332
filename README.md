@@ -1,4 +1,4 @@
-<h1 class=text-3xl>I'm Parminder Cristoria</h1>
+<h1>I'm Parminder Cristoria</h1>
 
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
@@ -11,7 +11,7 @@
 
 ---
 
-### 🚀 What I'm Currently Building
+<h1>What I'm Currently Building</h1>
 
 - 🎓 **OJT Monitoring System** - Streamlining internship tracking and management
 - 🌾 **Farmtrack** - Agricultural monitoring and management solution
@@ -101,7 +101,7 @@ const parminder = {
 
 ---
 
-<em><b>Thanks for dropping by! Feel free to check out my repos and say hi anytime 👋</b> </em>
+<em><b>Thanks for dropping by! Feel free to check out my repos!</b> </em>
 
 ---
 
