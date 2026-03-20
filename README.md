@@ -11,7 +11,7 @@
 
 ---
 
-<h1>What I'm Currently Building</h1>
+### What I'm Currently Building
 
 - 🎓 **OJT Monitoring System** - Streamlining internship tracking and management
 - 🌾 **Farmtrack** - Agricultural monitoring and management solution
