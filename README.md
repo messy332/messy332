@@ -1,8 +1,8 @@
-<h2>Hey, I'm Parminder Cristoria</h2>
+<h1>I'm Parminder Cristoria</h1>
 
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
-<p><em>Full Stack Developer & Mobile App Builder <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></em></p>
+<p><em> Frontend Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></em></p>
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parminder-cristoria-1a3b38393)
 ![GitHub followers](https://img.shields.io/github/followers/messy332?label=Follow&style=social)
@@ -94,7 +94,7 @@ const parminder = {
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| 🎓 **OJT Monitoring System** | Track and manage internship activities | Laravel, Tailwind CSS, MySQL |
+| 🎓 **OJT Monitoring System** | Track and manage internship activities | Laravel, Tailwind CSS, PostgreSQL |
 | 🌾 **Farmtrack** | Agricultural monitoring solution | Laravel, Tailwind CSS, MySQL |
 | 🏥 **Clinic Appointment System** | Healthcare scheduling platform | PHP, HTML, CSS, MySQL |
 | 📱 **Scape** | Coffee cup detection app using camera & AI | Flutter, Dart |
